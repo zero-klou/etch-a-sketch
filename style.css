@@ -1,0 +1,59 @@
+html {
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+
+body {
+	min-height: 100vh;
+	background-color: grey;
+	display: flex;
+	align-items: center;
+}
+
+*,
+*::after,
+*::before {
+	box-sizing: inherit;
+	margin: 0;
+	padding: 0;
+}
+
+.container {
+	width: 800px;
+	background-color: #fff;
+	margin: 0 auto;
+	min-height: 600px;
+	overflow: scroll auto auto;
+	padding: 20px 40px;
+}
+
+.control {
+	display: flex;
+	justify-content: center;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.control input,
+.control button {
+	font-size: 18px;
+}
+
+.control-button {
+	padding: 10px 20px;
+}
+
+.wall {
+	width: 400px;
+	margin: 0 auto;
+	border: 1px solid #000;
+}
+
+.row {
+	display: flex;
+}
+
+.el {
+	flex-grow: 1;
+	aspect-ratio: 1 / 1;
+}
